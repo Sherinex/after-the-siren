@@ -1,0 +1,88 @@
+﻿strategy,wave,enemies,kills,leaks,result,gold_start,spent,refund,gold_after_build,rewards,bonus,gold_end,damage,towers,combat_seconds,purchases,leaks_without_buying
+greedy,1,12,12,0,CLEAR,200,150,0,50,108,18,176,24,1,27.54,Sniper Turret @ Plot (Side 5-6),12
+greedy,2,15,15,0,CLEAR,176,150,0,26,135,18,179,30,2,21.6,Sniper Turret @ Plot (295),0
+greedy,3,18,18,0,CLEAR,179,150,0,29,162,18,209,36,3,21.96,Sniper Turret @ Plot (114),0
+greedy,4,22,22,0,CLEAR,209,150,0,59,208,18,285,54,4,24.68,Sniper Turret @ Plot (252),0
+greedy,5,26,26,0,CLEAR,285,250,0,35,246,18,299,64,6,27.5,Sniper Turret @ Plot (Side 5-10); Basic Turret @ Plot (4),0
+greedy,6,30,30,0,CLEAR,299,250,0,49,284,18,351,74,8,27.44,Sniper Turret @ Plot (275); Basic Turret @ Plot (Side 2-1),0
+greedy,7,34,34,0,CLEAR,351,300,0,51,220,18,289,152,10,27.9,Sniper Turret @ Plot (90); Sniper Turret @ Plot (273),0
+greedy,8,39,39,0,CLEAR,289,250,0,39,252,18,309,174,12,34.82,Sniper Turret @ Plot (Side 5-1); Basic Turret @ Plot (34),0
+greedy,9,44,44,0,CLEAR,309,300,0,9,286,18,313,198,14,27.2,Sniper Turret @ Plot (167); Sniper Turret @ Plot (Side 5-11),0
+greedy,10,49,49,0,CLEAR,313,300,0,13,318,18,349,269,16,32.3,Sniper Turret @ Plot (78); Sniper Turret @ Plot (Side 2-11),0
+greedy,11,54,54,0,CLEAR,349,300,0,49,350,18,417,296,18,29.74,Sniper Turret @ Plot (86); Sniper Turret @ Plot (237),0
+greedy,12,60,60,0,WIN,417,400,0,17,390,0,407,330,21,30.78,Sniper Turret @ Plot (37); Sniper Turret @ Plot (69); Basic Turret @ Plot (83),0
+efficient,1,12,12,0,CLEAR,200,150,0,50,108,18,176,24,1,27.54,Sniper Turret @ Plot (Side 5-6),12
+efficient,2,15,15,0,CLEAR,176,0,0,176,135,18,329,30,1,31.7,,0
+efficient,3,18,18,0,CLEAR,329,0,0,329,162,18,509,36,1,36.78,,0
+efficient,4,22,22,0,CLEAR,509,150,0,359,208,18,585,54,2,31.38,Sniper Turret @ Plot (295),6
+efficient,5,26,26,0,CLEAR,585,0,0,585,246,18,849,64,2,38.12,,0
+efficient,6,30,30,0,CLEAR,849,0,0,849,284,18,1151,74,2,46.38,,0
+efficient,7,34,34,0,CLEAR,1151,450,0,701,220,18,939,152,5,41.1,Sniper Turret @ Plot (114); Sniper Turret @ Plot (252); Sniper Turret @ Plot (Side 5-10),19
+efficient,8,39,39,0,CLEAR,939,0,0,939,252,18,1209,174,5,43.86,,0
+efficient,9,44,44,0,CLEAR,1209,150,0,1059,286,18,1363,198,6,39.76,Sniper Turret @ Plot (275),3
+efficient,10,49,49,0,CLEAR,1363,600,0,763,318,18,1099,269,10,41.78,Sniper Turret @ Plot (90); Sniper Turret @ Plot (273); Sniper Turret @ Plot (Side 5-1); Sniper Turret @ Plot (34),18
+efficient,11,54,54,0,CLEAR,1099,150,0,949,350,18,1317,296,11,39.78,Sniper Turret @ Plot (167),2
+efficient,12,60,60,0,WIN,1317,0,0,1317,390,0,1707,330,11,43.36,,0
+mixed,1,12,12,0,CLEAR,200,150,0,50,108,18,176,24,1,27.54,Sniper Turret @ Plot (Side 5-6),12
+mixed,2,15,15,0,CLEAR,176,100,0,76,135,18,229,30,2,31.7,Basic Turret @ Plot (84),0
+mixed,3,18,18,0,CLEAR,229,150,0,79,162,18,259,36,3,29.3,Sniper Turret @ Plot (295),0
+mixed,4,22,22,0,CLEAR,259,250,0,9,208,18,235,54,5,29.9,Basic Turret @ Plot (4); Sniper Turret @ Plot (252),0
+mixed,5,26,26,0,CLEAR,235,200,0,35,246,18,299,64,7,30.6,Basic Turret @ Plot (Side 2-1); Basic Turret @ Plot (34),0
+mixed,6,30,30,0,CLEAR,299,250,0,49,284,18,351,74,9,33.98,Sniper Turret @ Plot (114); Basic Turret @ Plot (83),0
+mixed,7,34,34,0,CLEAR,351,300,0,51,220,18,289,152,11,35.78,Sniper Turret @ Plot (Side 5-10); Sniper Turret @ Plot (275),0
+mixed,8,39,39,0,CLEAR,289,250,0,39,252,18,309,174,13,27.84,Basic Turret @ Plot (241); Sniper Turret @ Plot (90),0
+mixed,9,44,44,0,CLEAR,309,250,0,59,286,18,363,198,15,27.9,Basic Turret @ Plot (176); Sniper Turret @ Plot (273),0
+mixed,10,49,49,0,CLEAR,363,350,0,13,318,18,349,269,18,32.5,Basic Turret @ Plot (242); Sniper Turret @ Plot (Side 5-1); Basic Turret @ Plot (Side 1-10),0
+mixed,11,54,54,0,CLEAR,349,250,0,99,350,18,467,296,20,30.02,Sniper Turret @ Plot (167); Basic Turret @ Plot (1),0
+mixed,12,60,60,0,WIN,467,400,0,67,390,0,457,330,23,32.2,Sniper Turret @ Plot (Side 5-11); Basic Turret @ Plot (Side 2-6); Sniper Turret @ Plot (78),0
+basic,1,12,12,0,CLEAR,200,200,0,0,108,18,126,24,2,30.82,Basic Turret @ Plot (Side 2-1); Basic Turret @ Plot (34),12
+basic,2,15,15,0,CLEAR,126,100,0,26,135,18,179,30,3,33.68,Basic Turret @ Plot (84),0
+basic,3,18,18,0,CLEAR,179,100,0,79,162,18,259,36,4,30.8,Basic Turret @ Plot (252),0
+basic,4,22,22,0,CLEAR,259,200,0,59,208,18,285,54,6,32.6,Basic Turret @ Plot (241); Basic Turret @ Plot (4),0
+basic,5,26,26,0,CLEAR,285,200,0,85,246,18,349,64,8,31.82,Basic Turret @ Plot (176); Basic Turret @ Plot (83),0
+basic,6,30,30,0,CLEAR,349,300,0,49,284,18,351,74,11,32.96,Basic Turret @ Plot (114); Basic Turret @ Plot (90); Basic Turret @ Plot (242),0
+basic,7,34,34,0,CLEAR,351,300,0,51,220,18,289,152,14,34.3,Basic Turret @ Plot (Side 5-1); Basic Turret @ Plot (Side 5-6); Basic Turret @ Plot (Side 1-10),0
+basic,8,39,39,0,CLEAR,289,200,0,89,252,18,359,174,16,34.2,Basic Turret @ Plot (1); Basic Turret @ Plot (Side 2-6),0
+basic,9,44,44,0,CLEAR,359,300,0,59,286,18,363,198,19,34.92,Basic Turret @ Plot (Side 5-10); Basic Turret @ Plot (28); Basic Turret @ Plot (75),0
+basic,10,49,49,0,CLEAR,363,300,0,63,318,18,399,269,22,34.6,Basic Turret @ Plot (78); Basic Turret @ Plot (89); Basic Turret @ Plot (103),0
+basic,11,54,54,0,CLEAR,399,300,0,99,350,18,467,296,25,31.54,Basic Turret @ Plot (133); Basic Turret @ Plot (151); Basic Turret @ Plot (166),0
+basic,12,60,60,0,WIN,467,400,0,67,390,0,457,330,29,33.66,Basic Turret @ Plot (247); Basic Turret @ Plot (295); Basic Turret @ Plot (Side 2-10); Basic Turret @ Plot (Side 2-11),0
+sniper,1,12,12,0,CLEAR,200,150,0,50,108,18,176,24,1,27.54,Sniper Turret @ Plot (Side 5-6),12
+sniper,2,15,15,0,CLEAR,176,150,0,26,135,18,179,30,2,21.6,Sniper Turret @ Plot (295),0
+sniper,3,18,18,0,CLEAR,179,150,0,29,162,18,209,36,3,21.96,Sniper Turret @ Plot (114),0
+sniper,4,22,22,0,CLEAR,209,150,0,59,208,18,285,54,4,24.68,Sniper Turret @ Plot (252),0
+sniper,5,26,26,0,CLEAR,285,150,0,135,246,18,399,64,5,27.5,Sniper Turret @ Plot (Side 5-10),0
+sniper,6,30,30,0,CLEAR,399,300,0,99,284,18,401,74,7,27.3,Sniper Turret @ Plot (275); Sniper Turret @ Plot (90),0
+sniper,7,34,34,0,CLEAR,401,300,0,101,220,18,339,152,9,27.82,Sniper Turret @ Plot (273); Sniper Turret @ Plot (Side 5-1),0
+sniper,8,39,39,0,CLEAR,339,300,0,39,252,18,309,174,11,28.24,Sniper Turret @ Plot (34); Sniper Turret @ Plot (167),0
+sniper,9,44,44,0,CLEAR,309,300,0,9,286,18,313,198,13,27.68,Sniper Turret @ Plot (Side 5-11); Sniper Turret @ Plot (78),0
+sniper,10,49,49,0,CLEAR,313,300,0,13,318,18,349,269,15,32.46,Sniper Turret @ Plot (Side 2-11); Sniper Turret @ Plot (86),0
+sniper,11,54,54,0,CLEAR,349,300,0,49,350,18,417,296,17,31.28,Sniper Turret @ Plot (237); Sniper Turret @ Plot (37),0
+sniper,12,60,60,0,WIN,417,300,0,117,390,0,507,330,19,32.62,Sniper Turret @ Plot (69); Sniper Turret @ Plot (98),0
+lean,1,12,12,0,CLEAR,200,150,0,50,108,18,176,24,1,27.54,Sniper Turret @ Plot (Side 5-6),12
+lean,2,15,15,0,CLEAR,176,150,0,26,135,18,179,30,2,21.6,Sniper Turret @ Plot (295),0
+lean,3,18,18,0,CLEAR,179,150,0,29,162,18,209,36,3,21.96,Sniper Turret @ Plot (114),0
+lean,4,22,22,0,CLEAR,209,150,0,59,208,18,285,54,4,24.68,Sniper Turret @ Plot (252),0
+lean,5,26,26,0,CLEAR,285,150,0,135,246,18,399,64,5,27.5,Sniper Turret @ Plot (Side 5-10),0
+lean,6,30,30,0,CLEAR,399,150,0,249,284,18,551,74,6,27.44,Sniper Turret @ Plot (275),0
+lean,7,34,34,0,CLEAR,551,150,0,401,220,18,639,152,7,34.14,Sniper Turret @ Plot (90),0
+lean,8,39,39,0,CLEAR,639,150,0,489,252,18,759,174,8,28.08,Sniper Turret @ Plot (273),0
+lean,9,44,44,0,CLEAR,759,150,0,609,286,18,913,198,9,27.58,Sniper Turret @ Plot (Side 5-1),0
+lean,10,49,49,0,CLEAR,913,150,0,763,318,18,1099,269,10,38.26,Sniper Turret @ Plot (34),0
+lean,11,54,54,0,CLEAR,1099,150,0,949,350,18,1317,296,11,38.56,Sniper Turret @ Plot (167),1
+lean,12,60,60,0,WIN,1317,150,0,1167,390,0,1557,330,12,39.8,Sniper Turret @ Plot (Side 5-11),0
+mistake,1,12,6,1,LOSS,200,200,0,0,54,0,54,18,2,28.32,Basic Turret @ Plot (Side 1-7); Basic Turret @ Plot (Side 2-1),12
+late-mistake,1,12,12,0,CLEAR,200,150,0,50,108,18,176,24,1,27.54,Sniper Turret @ Plot (Side 5-6),12
+late-mistake,2,15,15,0,CLEAR,176,100,0,76,135,18,229,30,2,31.7,Basic Turret @ Plot (84),0
+late-mistake,3,18,18,0,CLEAR,229,150,0,79,162,18,259,36,3,29.3,Sniper Turret @ Plot (295),0
+late-mistake,4,22,22,0,CLEAR,259,250,0,9,208,18,235,54,5,29.9,Basic Turret @ Plot (4); Sniper Turret @ Plot (252),0
+late-mistake,5,26,26,0,CLEAR,235,200,0,35,246,18,299,64,7,30.6,Basic Turret @ Plot (Side 2-1); Basic Turret @ Plot (34),0
+late-mistake,6,30,30,0,CLEAR,299,250,0,49,284,18,351,74,9,33.98,Sniper Turret @ Plot (114); Basic Turret @ Plot (83),0
+late-mistake,7,34,34,0,CLEAR,351,300,0,51,220,18,289,152,11,35.78,Sniper Turret @ Plot (Side 5-10); Sniper Turret @ Plot (275),0
+late-mistake,8,39,39,0,CLEAR,289,250,0,39,252,18,309,174,13,27.84,Basic Turret @ Plot (241); Sniper Turret @ Plot (90),0
+late-mistake,9,44,44,0,CLEAR,309,250,0,59,286,18,363,198,15,27.9,Basic Turret @ Plot (176); Sniper Turret @ Plot (273),0
+late-mistake,10,49,49,0,CLEAR,363,0,0,363,318,18,699,269,15,33.6,,0
+late-mistake,11,54,54,0,CLEAR,699,600,0,99,350,18,467,296,20,30.04,Basic Turret @ Plot (242); Sniper Turret @ Plot (Side 5-1); Basic Turret @ Plot (Side 1-10); Sniper Turret @ Plot (167); Basic Turret @ Plot (1),0
+late-mistake,12,60,60,0,WIN,467,400,0,67,390,0,457,330,23,32.28,Sniper Turret @ Plot (Side 5-11); Basic Turret @ Plot (Side 2-6); Sniper Turret @ Plot (78),0
+weak-opening,1,12,0,1,LOSS,200,200,0,0,0,0,0,0,2,24.06,Basic Turret @ Plot (Side 1-7); Basic Turret @ Plot (Side 1-8),12
+recover-opening,1,12,0,1,LOSS,200,200,0,0,0,0,0,0,2,24.06,Basic Turret @ Plot (Side 1-7); Basic Turret @ Plot (Side 1-8),12

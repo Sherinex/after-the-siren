@@ -1,0 +1,35 @@
+# Unity-generated state and local backups
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/ProfilerCaptures/
+/_Backup_Claude/
+MemoryCaptures/
+
+# Editor and OS caches
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.suo
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Local signing material and secrets
+*.keystore
+*.jks
+*.pfx
+*.p12
+.env
+.env.*
+
+# Unity build diagnostics
+*_BurstDebugInformation_DoNotShip/
